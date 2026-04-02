@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Clone AI - Professional Ses Klonlama</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-wave-square"></i>
+                <span>Voice Clone AI</span>
+            </div>
+            <nav class="nav">
+                <a href="#clone" class="nav-link">
+                    <i class="fas fa-microphone"></i>
+                    <span>Ses Klonla</span>
+                </a>
+                <a href="#speak" class="nav-link">
+                    <i class="fas fa-volume-up"></i>
+                    <span>Seslen</span>
+                </a>
+                <a href="#voices" class="nav-link">
+                    <i class="fas fa-users"></i>
+                    <span>Seslerim</span>
+                </a>
+                <button class="theme-toggle" id="theme-toggle" title="Temany çalyş">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">
+                    <i class="fas fa-sparkles"></i>
+                    <span>Merdan Ysmaýylow</span>
+                </div>
+                <h1 class="hero-title">
+                    Siziň Sesiňizi<br>
+                    <span class="gradient-text">AI Klonlaýar</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Öz sesiňizi klonlaň we teksti tabşyryk sesine öwüriň. 
+                    Professional ses klonlama tehnologiýasy bilen tanyş boluň.
+                </p>
+                <div class="hero-actions">
+                    <a href="#clone" class="btn btn-primary btn-lg">
+                        <i class="fas fa-microphone-lines"></i>
+                        <span>Sesimi Klonla</span>
+                    </a>
+                    <a href="#speak" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-play"></i>
+                        <span>Synap Gör</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="sound-wave">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+                <div class="floating-card card-1">
+                    <i class="fas fa-check-circle"></i>
+                    <span>99% Deň Dereje</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-bolt"></i>
+                    <span>Çalt Proses</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microphone-alt"></i>
+                    </div>
+                    <h3>Ses Ýazgy</h3>
+                    <p>Brauzeriňizden göni ses ýazgy alyň. Hiç bir programma gerek däl.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clone"></i>
+                    </div>
+                    <h3>AI Klonlama</h3>
+                    <p>Biz sesiňizi öwrenip, takyk klon döredýäris.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <h3>Text-to-Speech</h3>
+                    <p>Islän tekstiňizi klonlanan sesiňiz bilen seslendirip bilersiňiz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voice Clone Section -->
+    <section id="clone" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Ses Klonlama</span>
+                <h2 class="section-title">Täze Ses Klonla</h2>
+                <p class="section-subtitle">Sesiňizi ýükläň ýa-da göni ýazgy alyň</p>
+            </div>
+
+            <div class="clone-container">
+                <!-- Upload Method -->
+                <div class="clone-method">
+                    <div class="method-tabs">
+                        <button class="tab-btn active" data-tab="upload">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <span>Faýl Ýükle</span>
+                        </button>
+                        <button class="tab-btn" data-tab="record">
+                            <i class="fas fa-microphone"></i>
+                            <span>Ýazgy Al</span>
+                        </button>
+                    </div>
+
+                    <!-- Upload Tab -->
+                    <div class="tab-content active" id="upload-tab">
+                        <div class="upload-zone" id="upload-zone">
+                            <input type="file" id="file-input" multiple accept="audio/*" hidden>
+                            <div class="upload-icon">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                            </div>
+                            <h3>Ses Faýllaryny Süýşüriň</h3>
+                            <p>MP3, WAV, M4A, OGG faýllary (min. 1 minut)</p>
+                            <button class="btn btn-outline" onclick="document.getElementById('file-input').click()">
+                                Faýl Saýla
+                            </button>
+                        </div>
+                        <div class="file-list" id="file-list"></div>
+                    </div>
+
+                    <!-- Record Tab -->
+                    <div class="tab-content" id="record-tab">
+                        <div class="recorder-container">
+                            <div class="recorder-visual">
+                                <div class="recorder-circle" id="recorder-circle">
+                                    <i class="fas fa-microphone"></i>
+                                </div>
+                                <div class="recording-waves" id="recording-waves">
+                                    <span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
+                            <div class="recorder-timer" id="recorder-timer">00:00</div>
+                            <div class="recorder-status" id="recorder-status">Ýazgy başlamak üçin basyň</div>
+                            <div class="recorder-actions">
+                                <button class="btn btn-record" id="record-btn">
+                                    <i class="fas fa-microphone"></i>
+                                    <span>Ýazgy Başla</span>
+                                </button>
+                                <button class="btn btn-stop hidden" id="stop-btn">
+                                    <i class="fas fa-stop"></i>
+                                    <span>Ýazgy Duruz</span>
+                                </button>
+                            </div>
+                            <div class="recorded-audio" id="recorded-audio"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Voice Info Form -->
+                <div class="voice-form">
+                    <h3><i class="fas fa-info-circle"></i> Ses Maglumaty</h3>
+                    <div class="form-group">
+                        <label for="voice-name">Ses Ady *</label>
+                        <input type="text" id="voice-name" placeholder="Mysal: Meniň Sesim">
+                    </div>
+                    <div class="form-group">
+                        <label for="voice-desc">Tanyşdyryş</label>
+                        <textarea id="voice-desc" rows="3" placeholder="Bu ses hakda maglumat..."></textarea>
+                    </div>
+                    <div class="form-info">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Netijeli klonlama üçin azyndan 1 minut ses gerekli.</span>
+                    </div>
+                    <button class="btn btn-primary btn-block" id="clone-btn" disabled>
+                        <i class="fas fa-magic"></i>
+                        <span>Sesi Klonla</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Text to Speech Section -->
+    <section id="speak" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Text-to-Speech</span>
+                <h2 class="section-title">Teksti Sese Öwür</h2>
+                <p class="section-subtitle">Klonlanan sesiňiz bilen islän teksti seslendiriň</p>
+            </div>
+
+            <div class="tts-container">
+                <div class="tts-input">
+                    <div class="input-header">
+                        <label><i class="fas fa-keyboard"></i> Tekstiňiz</label>
+                        <span class="char-count" id="char-count">0 / 5000</span>
+                    </div>
+                    <textarea 
+                        id="tts-text" 
+                        rows="8" 
+                        placeholder="Mysal: Salam! Men AI ses klonlama tehnologiýasy bilme işleýärin..."
+                        maxlength="5000"
+                    ></textarea>
+                    <div class="input-actions">
+                        <button class="btn btn-icon" id="clear-text" title="Arassala">
+                            <i class="fas fa-trash-alt"></i>
+                        </button>
+                        <button class="btn btn-icon" id="paste-text" title="Gaýtala">
+                            <i class="fas fa-paste"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tts-settings">
+                    <div class="setting-group">
+                        <label><i class="fas fa-user-voice"></i> Ses Saýla</label>
+                        <select id="voice-select">
+                            <option value="">Ses saýlaň...</option>
+                        </select>
+                    </div>
+                    <div class="setting-group">
+                        <label><i class="fas fa-cog"></i> Model</label>
+                        <select id="model-select">
+                            <option value="eleven_multilingual_v2">Eleven Multilingual v2</option>
+                            <option value="eleven_monolingual_v1">Eleven Monolingual v1</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary btn-generate" id="generate-btn">
+                        <i class="fas fa-volume-up"></i>
+                        <span>Ses Döret</span>
+                    </button>
+                </div>
+
+                <div class="tts-output hidden" id="tts-output">
+                    <div class="output-header">
+                        <i class="fas fa-music"></i>
+                        <span>Döredilen Ses</span>
+                    </div>
+                    <audio id="audio-player" controls></audio>
+                    <div class="output-actions">
+                        <a href="#" class="btn btn-outline" id="download-btn" download>
+                            <i class="fas fa-download"></i>
+                            <span>Ýükle</span>
+                        </a>
+                        <button class="btn btn-outline" id="new-audio-btn">
+                            <i class="fas fa-plus"></i>
+                            <span>Täze Ses</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Voices Section -->
+    <section id="voices" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Seslerim</span>
+                <h2 class="section-title">Klonlanan Seslerim</h2>
+                <p class="section-subtitle">Ähli klonlanan sesleriňizi dolandyryň</p>
+            </div>
+
+            <div class="voices-grid" id="voices-grid">
+                <div class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Sesler ýüklenýär...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-wave-square"></i>
+                        <span>Voice Clone AI</span>
+                    </div>
+                    <p>Professional ses klonlama platformasy.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#clone">Ses Klonla</a>
+                    <a href="#speak">Text-to-Speech</a>
+                    <a href="#voices">Seslerim</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Voice Clone AI. Merdan Ysmayylov. Ähli hukuklar goralan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay hidden" id="loading-overlay">
+        <div class="loading-content">
+            <div class="spinner-large"></div>
+            <p id="loading-text">Proseslenýär...</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
